@@ -40,3 +40,5 @@
 框架借鉴海通证券2023年2月23日《通往绝对收益之路（七）——左侧布局的逆周期投资》及 Verdad 团队2021年 *Countercyclical Investing: Foundations of a Cycle-Driven Approach to Asset Allocation*。
 
 本仓库仅公开研究摘要与两幅自有回测图，不提供全文、代码、底稿或原始数据。完整研报在岗位投递时定向提供。历史测算不代表未来收益；权利说明见 [COPYRIGHT.md](COPYRIGHT.md)。
+
+完整版继续私密保存，其确切版本的 SHA-256 指纹及核对范围见 [FULL_REPORT_FINGERPRINT.md](FULL_REPORT_FINGERPRINT.md)。
